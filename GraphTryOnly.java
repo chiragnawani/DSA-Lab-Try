@@ -10,15 +10,11 @@ public class GraphTryOnly{
     }
 
     void displayMatrix() {
-
         System.out.println("\nAdjacency Matrix:");
-
         for (int i = 0; i < n; i++) {
-
             for (int j = 0; j < n; j++) {
                 System.out.print(adj[i][j] + " ");
             }
-
             System.out.println();
         }
     }
@@ -32,7 +28,6 @@ public class GraphTryOnly{
         while(!q.isEmpty()){
             int current = q.remove();
             System.out.print(current + " ");
-
             for(int i=0; i<n; i++){
                 if(adj[current][i] == 1 && !visited[i]){
                     visited[i] = true;
@@ -57,7 +52,7 @@ public class GraphTryOnly{
             }
         }
     }
-    
+
     public static void main(String [] args){
         Scanner sc = new Scanner(System.in);
         GraphTryOnly g = new GraphTryOnly(4);
