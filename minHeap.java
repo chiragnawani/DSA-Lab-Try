@@ -15,7 +15,6 @@ public class MinHeap {
             int parent = (i - 1) / 2;
 
             if (heap[i] < heap[parent]) {
-
                 int temp = heap[i];
                 heap[i] = heap[parent];
                 heap[parent] = temp;
@@ -75,14 +74,12 @@ public class MinHeap {
     }
 
     public static void main(String[] args) {
-
         insert(10);
         insert(20);
         insert(15);
         insert(40);
         insert(30);
         insert(5);
-
         display();
     }
 }
