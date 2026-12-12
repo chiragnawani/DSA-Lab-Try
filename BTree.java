@@ -4,7 +4,6 @@ class BTree{
         Node[] children;
         int n;
         boolean leaf;
-
         Node(int order, boolean leaf){
             keys = new int[order];
             children = new Node[order + 1];
@@ -15,8 +14,6 @@ class BTree{
 
     int order;
     Node root;
-
-
     BTree(int order){
         if(order<3){
             throw new IllegalArgumentException("Order must be >= 3");
