@@ -57,12 +57,10 @@ public class GraphTryOnly{
         Scanner sc = new Scanner(System.in);
         GraphTryOnly g = new GraphTryOnly(4);
         int e = 4;
-
         System.out.print("Enter Edges(V1 V2)");
         for(int i = 0; i<e; i++){
             int u = sc.nextInt();
             int v = sc.nextInt();
-
             g.adj[u][v] = 1;
             g.adj[v][u] = 1;
         }

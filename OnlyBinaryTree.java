@@ -76,8 +76,6 @@ class OnlyBinaryTree{
         }
     }
 
-
-
     void inOrder(){
         inOrderTraverse(root);
     }
@@ -89,7 +87,6 @@ class OnlyBinaryTree{
         System.out.println(root);
         inOrderTraverse(root.right);
     }
-
     public static void main (String [] args){
     OnlyBinaryTree b = new OnlyBinaryTree();
     b.build();
