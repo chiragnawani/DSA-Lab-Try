@@ -4,14 +4,11 @@ public class MinHeap {
     static int size = 0;
 
     public static void insert(int value) {
-
         int i = size;
-
         heap[i] = value;
         size++;
 
         while (i > 0) {
-
             int parent = (i - 1) / 2;
 
             if (heap[i] < heap[parent]) {
@@ -20,14 +17,11 @@ public class MinHeap {
                 heap[parent] = temp;
 
                 i = parent;
-
             } else {
                 break;
             }
         }
     }
-    void heapifyup(int i){}
-    void heapifydown(int i){}
     public static void delete(int key){
         if(size == 0){
             System.out.println("Heap is Empty");
@@ -65,11 +59,9 @@ public class MinHeap {
         }
     }
     public static void display() {
-
         for (int i = 0; i < size; i++) {
             System.out.print(heap[i] + " ");
         }
-
         System.out.println();
     }
 
