@@ -8,7 +8,6 @@ class Node{
 }
 class BST{
     Node root = null;
-
     Node insertNode(Node root, int val){
         if(root == null){
             root = new Node(val);
@@ -25,7 +24,6 @@ class BST{
     void insert(int val){
         root = insertNode(root, val);
     }
-
     //Traversals
     void inorder(Node root){
         if(root == null){

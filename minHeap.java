@@ -1,5 +1,4 @@
 public class MinHeap {
-
     static int[] heap = new int[100];
     static int size = 0;
 
@@ -10,7 +9,6 @@ public class MinHeap {
 
         while (i > 0) {
             int parent = (i - 1) / 2;
-
             if (heap[i] < heap[parent]) {
                 int temp = heap[i];
                 heap[i] = heap[parent];
@@ -29,7 +27,6 @@ public class MinHeap {
         int min = heap[0];
         heap[0] = heap[size-1];
         size--;
-
         heapifyDown(0);
     }
     public static void heapifyDown(int i){

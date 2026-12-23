@@ -21,7 +21,6 @@ class RedBlackTree{
         }
         root.color = "B";
     }
-
     Node insertNode(Node root, Node temp, int val){
         if(root == null){
             Node newNode = new Node(val);
@@ -89,7 +88,6 @@ class RedBlackTree{
     }
 
 
-
     //Deletion
     Node search(int n) {
         Node temp = root;
@@ -111,8 +109,6 @@ class RedBlackTree{
 
         return temp;
     }
-
-    
     void delete(int val){
         if(root == null){
             return;

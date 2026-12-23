@@ -36,7 +36,6 @@ public class GraphTryOnly{
             }
         }
     }
-
     void dfs(int start){
         visited = new boolean[n];
         System.out.println("\nDFS Traversal:");
@@ -52,7 +51,6 @@ public class GraphTryOnly{
             }
         }
     }
-
     public static void main(String [] args){
         Scanner sc = new Scanner(System.in);
         GraphTryOnly g = new GraphTryOnly(4);
