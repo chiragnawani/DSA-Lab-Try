@@ -2,12 +2,14 @@ class Node{
     int data;
     Node left, right;
     int height;
+
     Node(int data){
         this.data = data;
         left = right = null;
         height = 1;
     }
 }
+
 
 class AVLTree{
     Node root;
@@ -48,7 +50,6 @@ class AVLTree{
         }
         return root;
     }
-
 
     void delete(int data){
         root = deleteNode(root,data);

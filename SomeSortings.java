@@ -46,8 +46,6 @@ public class SomeSortings{
     // }
 
 
-
-
     public static int max(int a[]){
         int max = a[0];
         for(int a1: a){
@@ -98,6 +96,7 @@ public class SomeSortings{
 
 
     public static void mergeSort(int a[], int lb, int ub){
+
         if(lb<ub){
             int mid = (lb+ub)/2;
             mergeSort(a,lb,mid);
@@ -110,6 +109,7 @@ public class SomeSortings{
         int j = mid+1;
         int k = lb;
         int [] b = new int[ub+1];
+
         while(i<=mid && j<=ub){
             if(a[i]<=a[j]){
                 b[k] = a[i];
@@ -120,6 +120,7 @@ public class SomeSortings{
             }
             k++;
         }
+
         while (i <= mid) {
             b[k] = a[i];
             i++;
@@ -135,6 +136,7 @@ public class SomeSortings{
             a[x] = b[x];
         }
     }
+
     public static void main(String [] args){
         // bubbleSort();
         // int [] a = quickSort(arr, 0, n-1);

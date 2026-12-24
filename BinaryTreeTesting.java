@@ -6,6 +6,7 @@
 //         Node left = right = null;
 //     }
 // }
+
 // public class BinaryTreeTesting{
 //     Node root;
 //     Node insertNode(Node root, int data){
@@ -23,7 +24,6 @@
 //     void insert(int data){
 //         root = insertNode(root,data);
 //     }
-
 //     Node deleteNode(Node root, int key){
 //         if(root == null){
 //             return root;
