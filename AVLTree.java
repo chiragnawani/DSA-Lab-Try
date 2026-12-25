@@ -54,7 +54,6 @@ class AVLTree{
     void delete(int data){
         root = deleteNode(root,data);
     }
-
     Node deleteNode(Node root, int key){
         if(root == null){
             return null;

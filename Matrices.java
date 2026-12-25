@@ -10,6 +10,7 @@ class theMatrix{
             System.out.println();
         }
     }
+
     int[][] mul(int a[][], int b[][]){
         int result[][] = new int[n][n];
         for(int i=0; i<n; i++){
@@ -24,6 +25,7 @@ class theMatrix{
         return result;
     }
 }
+
 class LowerTriangularMatrix{
     Scanner sc = new Scanner(System.in);
     int n = 4;
@@ -41,6 +43,7 @@ class LowerTriangularMatrix{
             }
         }
     }
+    
     void display(){
         for(int i=0;i<n;i++){
             for(int j=0;j<n;j++){
