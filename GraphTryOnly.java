@@ -3,12 +3,10 @@ public class GraphTryOnly{
     int n;
     int [][] adj;
     boolean[] visited;
-
     GraphTryOnly(int n){
         this.n = n;
         adj = new int[n][n];
     }
-
     void displayMatrix() {
         System.out.println("\nAdjacency Matrix:");
         for (int i = 0; i < n; i++) {
@@ -18,7 +16,6 @@ public class GraphTryOnly{
             System.out.println();
         }
     }
-
     void bfs(int start){
         System.out.println("\nBFS Traversal:");
         Queue<Integer> q = new LinkedList<>();
