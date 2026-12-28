@@ -16,6 +16,7 @@ public class GraphTryOnly{
             System.out.println();
         }
     }
+    
     void bfs(int start){
         System.out.println("\nBFS Traversal:");
         Queue<Integer> q = new LinkedList<>();
