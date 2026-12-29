@@ -33,7 +33,6 @@ public class MinHeap {
         while(true){
             int left = 2*(i+1)-1;
             int right = 2*(i+1);
-
             int smallest = i;
 
             if(left<size && heap[left]<heap[smallest]){

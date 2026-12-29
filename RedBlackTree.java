@@ -2,7 +2,6 @@ class Node{
     int data;
     String color;
     Node left, right, parent;
-
     Node(int val){
         data = val;
         color = "R";
