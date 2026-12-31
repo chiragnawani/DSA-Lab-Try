@@ -34,15 +34,12 @@ public class MinHeap {
             int left = 2*(i+1)-1;
             int right = 2*(i+1);
             int smallest = i;
-
             if(left<size && heap[left]<heap[smallest]){
                 smallest = left;
             }
-
             if(right<size && heap[right]<heap[smallest]){
                 smallest = right;
             }
-
             if(smallest!=i){
                 int temp = heap[i];
                 heap[i] = heap[smallest];

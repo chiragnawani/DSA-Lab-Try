@@ -92,8 +92,10 @@ class Node{
         height = 1;
     }
 }
+
 public class BinaryTreeTesting{
     Node root;
+
     Node insertNode(Node root, int data){
         if(root == null){
             root = new Node(data);
